@@ -1,0 +1,35 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+.phpcs-cache
+
+# Composer
+/vendor/
+/composer.lock
+
+# Node / build tools, if ever added
+/node_modules/
+/dist/
+/build/
+
+# Plugin packages
+*.zip
+*.tar
+*.tar.gz
+
+# WordPress generated files
+/wp-content/uploads/

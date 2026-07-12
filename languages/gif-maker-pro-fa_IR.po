@@ -1,0 +1,443 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Gif Maker Pro 1.0.0\n"
+"POT-Creation-Date: 2026-07-12 02:00+0300\n"
+"PO-Revision-Date: 2026-07-12 02:04+0330\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: gif-maker-pro\n"
+"X-Generator: Poedit 3.5\n"
+
+msgid "Gif Maker Pro"
+msgstr "گیف میکر پرو"
+
+msgid "Create animated GIFs from uploaded images with per-frame timing."
+msgstr "ساخت گیف متحرک از تصاویر بارگذاری‌شده با زمان‌بندی جداگانه برای هر فریم."
+
+msgid "Create GIFs"
+msgstr "ساخت گیف"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Stats"
+msgstr "آمار"
+
+msgid "Shortcode"
+msgstr "شورتکد"
+
+msgid "GIF Builder"
+msgstr "گیف‌ساز"
+
+msgid "Upload Images"
+msgstr "بارگذاری تصاویر"
+
+msgid "Frames"
+msgstr "فریم‌ها"
+
+msgid "Interval (ms)"
+msgstr "زمان نمایش (میلی‌ثانیه)"
+
+msgid "Remove"
+msgstr "حذف"
+
+msgid "Remove frame"
+msgstr "حذف فریم"
+
+msgid "Generate GIF"
+msgstr "ساخت گیف"
+
+msgid "Download GIF"
+msgstr "دانلود گیف"
+
+msgid "Clear layers"
+msgstr "پاک کردن لایه‌ها"
+
+msgid "Processing..."
+msgstr "در حال پردازش..."
+
+msgid "Maximum number of images"
+msgstr "حداکثر تعداد تصاویر"
+
+msgid "Allowed formats"
+msgstr "فرمت‌های مجاز"
+
+msgid "Maximum file size per image (MB)"
+msgstr "حداکثر حجم هر تصویر (مگابایت)"
+
+msgid "Image processing limits"
+msgstr "محدودیت‌های پردازش تصویر"
+
+msgid "Largest image width (pixels)"
+msgstr "حداکثر عرض تصویر (پیکسل)"
+
+msgid "Largest image height (pixels)"
+msgstr "حداکثر ارتفاع تصویر (پیکسل)"
+
+msgid "Combined image limit (megapixels)"
+msgstr "حداکثر مجموع اندازه تصاویر (مگاپیکسل)"
+
+msgid "Longest frame delay (seconds)"
+msgstr "حداکثر زمان نمایش فریم (ثانیه)"
+
+msgid "These limits keep GIF creation responsive and prevent very large images from using too many server resources."
+msgstr "این محدودیت‌ها سرعت و پایداری ساخت گیف را حفظ می‌کنند و مانع مصرف بیش از حد منابع سرور توسط تصاویر بسیار بزرگ می‌شوند."
+
+msgid "Temporary upload filenames"
+msgstr "نام فایل‌های موقت آپلود"
+
+msgid "Randomize filenames"
+msgstr "تصادفی‌سازی نام فایل‌ها"
+
+msgid "Keep original filenames"
+msgstr "حفظ نام اصلی فایل‌ها"
+
+msgid "Randomized filenames are safer for public builders. Original filenames are sanitized and WordPress may still append a suffix to avoid duplicates."
+msgstr "نام‌های تصادفی برای سازنده‌های عمومی امن‌تر هستند. نام‌های اصلی پاک‌سازی می‌شوند و وردپرس ممکن است برای جلوگیری از تکرار، پسوندی به آن‌ها اضافه کند."
+
+msgid "Daily GIF limit for logged-in users"
+msgstr "حداکثر تعداد گیف روزانه برای کاربران واردشده"
+
+msgid "Maximum number of GIFs a logged-in user can create per day."
+msgstr "حداکثر تعداد گیفی که یک کاربر واردشده می‌تواند در روز ایجاد کند."
+
+msgid "Daily GIF limit for visitors"
+msgstr "حداکثر تعداد گیف روزانه برای بازدیدکنندگان"
+
+msgid "Maximum number of GIFs a visitor can create per day."
+msgstr "حداکثر تعداد گیفی که یک بازدیدکننده می‌تواند در روز ایجاد کند."
+
+msgid "Who can use the builder"
+msgstr "چه کسانی بتوانند از سازنده استفاده کنند"
+
+msgid "Logged-in users and visitors"
+msgstr "کاربران واردشده و بازدیدکنندگان"
+
+msgid "Logged-in users only"
+msgstr "فقط کاربران واردشده"
+
+msgid "Visitors only"
+msgstr "فقط بازدیدکنندگان"
+
+msgid "Upload behavior"
+msgstr "نحوه آپلود"
+
+msgid "Upload files when Generate GIF is clicked"
+msgstr "آپلود فایل‌ها هنگام کلیک روی ساخت گیف"
+
+msgid "Upload files immediately after selection"
+msgstr "آپلود فایل‌ها بلافاصله پس از انتخاب"
+
+msgid "Frame layout"
+msgstr "چیدمان فریم‌ها"
+
+msgid "Grid"
+msgstr "شبکه‌ای"
+
+msgid "Carousel"
+msgstr "کاروسل"
+
+msgid "Choose how uploaded images are displayed in the builder."
+msgstr "نحوه نمایش تصاویر بارگذاری‌شده در سازنده را انتخاب کنید."
+
+msgid "Images per row"
+msgstr "تعداد تصاویر در هر ردیف"
+
+msgid "Choose how many frame cards should be visible in each row."
+msgstr "مشخص کنید در هر ردیف چند کارت فریم نمایش داده شود."
+
+msgid "Google reCAPTCHA v3 Site Key"
+msgstr "کلید سایت گوگل reCAPTCHA v3"
+
+msgid "Google reCAPTCHA v3 Secret Key"
+msgstr "کلید مخفی گوگل reCAPTCHA v3"
+
+msgid "A secret key is already saved"
+msgstr "یک کلید مخفی از قبل ذخیره شده است"
+
+msgid "Leave this field empty to keep the saved key, or enter a new key to replace it."
+msgstr "برای حفظ کلید ذخیره‌شده، این فیلد را خالی بگذارید؛ برای جایگزینی آن، کلید جدید را وارد کنید."
+
+msgid "Enter both the site key and secret key to enable reCAPTCHA, or leave both empty to disable it."
+msgstr "برای فعال‌سازی reCAPTCHA، هم کلید سایت و هم کلید مخفی را وارد کنید؛ برای غیرفعال‌سازی هر دو را خالی بگذارید."
+
+msgid "Google reCAPTCHA requires both the site key and secret key. No settings were saved."
+msgstr "Google reCAPTCHA به هر دو کلید سایت و کلید مخفی نیاز دارد. هیچ تنظیمی ذخیره نشد."
+
+msgid "Remove the saved reCAPTCHA keys"
+msgstr "حذف کلیدهای ذخیره‌شده reCAPTCHA"
+
+msgid "Store generated GIFs permanently"
+msgstr "ذخیره دائمی گیف‌های ساخته‌شده"
+
+msgid "If enabled, generated GIFs are saved in the stored folder, shown in Stats, and remain there until an administrator deletes them. If disabled, generated GIFs are saved in the temp folder, shown in Stats, and removed automatically within 24 hours."
+msgstr "اگر فعال باشد، گیف‌های ساخته‌شده در پوشه stored ذخیره می‌شوند، در صفحه آمار نمایش داده می‌شوند و تا زمانی که مدیر آن‌ها را حذف نکند باقی می‌مانند. اگر غیرفعال باشد، گیف‌های ساخته‌شده در پوشه temp ذخیره می‌شوند، در صفحه آمار نمایش داده می‌شوند و طی ۲۴ ساعت به‌صورت خودکار حذف می‌شوند."
+
+msgid "Gif Maker style variant"
+msgstr "گونه استایل گیف میکر"
+
+msgid "Light"
+msgstr "روشن"
+
+msgid "Dark"
+msgstr "تیره"
+
+msgid "Light mode colors"
+msgstr "رنگ‌های حالت روشن"
+
+msgid "Dark mode colors"
+msgstr "رنگ‌های حالت تیره"
+
+msgid "Background color"
+msgstr "رنگ پس‌زمینه"
+
+msgid "Text color"
+msgstr "رنگ متن"
+
+msgid "Button color"
+msgstr "رنگ دکمه"
+
+msgid "Save Settings"
+msgstr "ذخیره تنظیمات"
+
+msgid "Settings saved."
+msgstr "تنظیمات ذخیره شد."
+
+msgid "Type"
+msgstr "نوع"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "Size"
+msgstr "حجم"
+
+msgid "Created"
+msgstr "ایجاد"
+
+msgid "Expires"
+msgstr "انقضا"
+
+msgid "Actions"
+msgstr "عملیات"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "No GIFs found."
+msgstr "هیچ گیفی یافت نشد."
+
+msgid "Copy this shortcode:"
+msgstr "این شورتکد را کپی کنید:"
+
+msgid "One or more files have an invalid format."
+msgstr "فرمت یک یا چند فایل مجاز نیست."
+
+msgid "Too many files selected."
+msgstr "تعداد فایل‌های انتخاب‌شده بیش از حد مجاز است."
+
+msgid "Too many files selected. Maximum allowed: %d."
+msgstr "تعداد فایل‌های انتخاب‌شده بیش از حد مجاز است. حداکثر تعداد مجاز: %d."
+
+msgid "One or more files exceed the maximum file size."
+msgstr "حجم یک یا چند فایل از حد مجاز بیشتر است."
+
+msgid "One or more images exceed the allowed dimensions."
+msgstr "ابعاد یک یا چند تصویر از حد مجاز بیشتر است."
+
+msgid "The selected images are too large to process together."
+msgstr "تصاویر انتخاب‌شده برای پردازش هم‌زمان بیش از حد بزرگ هستند."
+
+msgid "One or more frame intervals are outside the allowed range."
+msgstr "زمان نمایش یک یا چند فریم خارج از محدوده مجاز است."
+
+msgid "Daily GIF creation limit reached."
+msgstr "حد مجاز ساخت گیف روزانه پر شده است."
+
+msgid "Too many upload attempts. Please wait and try again."
+msgstr "تعداد تلاش‌های آپلود بیش از حد مجاز است. لطفاً کمی بعد دوباره تلاش کنید."
+
+msgid "Too many GIF generation attempts. Please wait and try again."
+msgstr "تعداد تلاش‌های ساخت گیف بیش از حد مجاز است. لطفاً کمی بعد دوباره تلاش کنید."
+
+msgid "You are not allowed to use this builder."
+msgstr "شما مجاز به استفاده از این سازنده نیستید."
+
+msgid "Captcha verification failed."
+msgstr "اعتبارسنجی کپچا ناموفق بود."
+
+msgid "GIF generation failed."
+msgstr "ساخت گیف ناموفق بود."
+
+msgid "GIF generation failed because the server ran out of memory or processing resources."
+msgstr "ساخت گیف ناموفق بود، چون حافظه یا منابع پردازشی سرور کافی نبود."
+
+msgid "The submitted files or frame timings are invalid."
+msgstr "فایل‌های ارسال‌شده یا زمان‌بندی فریم‌ها نامعتبر هستند."
+
+msgid "GIF generation is unavailable because neither GD nor Imagick is enabled on the server."
+msgstr "ساخت گیف در دسترس نیست، زیرا نه GD و نه Imagick روی سرور فعال نیست."
+
+msgid "GIF generation failed while writing the output file."
+msgstr "ساخت گیف هنگام نوشتن فایل خروجی ناموفق بود."
+
+msgid "Image upload failed. Please try again."
+msgstr "آپلود تصویر ناموفق بود. لطفاً دوباره تلاش کنید."
+
+msgid "This upload method is not currently allowed."
+msgstr "این روش آپلود در حال حاضر مجاز نیست."
+
+msgid "One or more uploaded temporary files are invalid or no longer available."
+msgstr "یک یا چند فایل موقت آپلودشده نامعتبر هستند یا دیگر در دسترس نیستند."
+
+msgid "The selected GIF could not be found."
+msgstr "گیف انتخاب‌شده پیدا نشد."
+
+msgid "The operation could not be saved to the database."
+msgstr "عملیات در پایگاه داده ذخیره نشد."
+
+msgid "The GIF file could not be deleted from the server."
+msgstr "فایل گیف از سرور حذف نشد."
+
+msgid "%1$d GIFs were deleted, but %2$d could not be deleted."
+msgstr "%1$d گیف حذف شد، اما %2$d گیف حذف نشد."
+
+msgid "Upload at least two images."
+msgstr "حداقل دو تصویر بارگذاری کنید."
+
+msgid "Drag and drop frames to reorder them."
+msgstr "برای تغییر ترتیب، فریم‌ها را بکشید و رها کنید."
+
+msgid "Administrator only"
+msgstr "فقط مدیر"
+
+msgid "The builder is currently unavailable for your access level."
+msgstr "سازنده برای سطح دسترسی شما فعال نیست."
+
+msgid "Generated GIFs"
+msgstr "گیف‌های ساخته‌شده"
+
+msgid "Status"
+msgstr "وضعیت"
+
+msgid "Temporary"
+msgstr "موقت"
+
+msgid "Stored"
+msgstr "ذخیره‌شده"
+
+msgid "Never"
+msgstr "هرگز"
+
+msgid "Deleted."
+msgstr "حذف شد."
+
+msgid "Delete this item?"
+msgstr "این مورد حذف شود؟"
+
+msgid "Total created GIFs"
+msgstr "تعداد کل گیف‌های ساخته‌شده"
+
+msgid "Requirements"
+msgstr "نیازمندی‌ها"
+
+msgid "Requirement"
+msgstr "نیازمندی"
+
+msgid "Required"
+msgstr "موردنیاز"
+
+msgid "Current"
+msgstr "فعلی"
+
+msgid "Result"
+msgstr "نتیجه"
+
+msgid "OK"
+msgstr "مناسب"
+
+msgid "Not OK"
+msgstr "مشکل دارد"
+
+msgid "PHP version"
+msgstr "نسخه PHP"
+
+msgid "Graphics engine"
+msgstr "موتور گرافیکی"
+
+msgid "GD or Imagick"
+msgstr "GD یا Imagick"
+
+msgid "GD: %1$s — Imagick: %2$s"
+msgstr "GD: %1$s — Imagick: %2$s"
+
+msgid "Memory limit"
+msgstr "محدودیت حافظه"
+
+msgid "Upload max filesize"
+msgstr "حداکثر حجم آپلود"
+
+msgid "Post max size"
+msgstr "حداکثر حجم ارسال"
+
+msgid "Page"
+msgstr "صفحه"
+
+msgid "Previous"
+msgstr "قبلی"
+
+msgid "Next"
+msgstr "بعدی"
+
+msgid "Select all"
+msgstr "انتخاب همه"
+
+msgid "Delete selected"
+msgstr "حذف موارد انتخاب‌شده"
+
+msgid "Choose images or drag them here"
+msgstr "تصاویر را انتخاب کنید یا آن‌ها را به اینجا بکشید و رها کنید"
+
+msgid "JPG, JPEG, PNG, WEBP"
+msgstr "JPG، JPEG، PNG، WEBP"
+
+msgid "Uploading..."
+msgstr "در حال آپلود..."
+
+msgid "Generated GIF preview"
+msgstr "پیش‌نمایش گیف ساخته‌شده"
+
+msgid "Error"
+msgstr "خطا"
+
+msgid "Suggested text:"
+msgstr "متن پیشنهادی:"
+
+msgid "Gif Maker Pro allows visitors and registered users to upload images and create animated GIFs. Uploaded images and generated GIFs are processed on this website's server and stored in the WordPress uploads directory."
+msgstr "گیف میکر پرو به بازدیدکنندگان و کاربران ثبت‌نام‌شده اجازه می‌دهد تصاویر را بارگذاری کرده و گیف‌های متحرک ایجاد کنند. تصاویر بارگذاری‌شده و گیف‌های تولیدشده روی سرور این وب‌سایت پردازش و در پوشه بارگذاری‌های وردپرس ذخیره می‌شوند."
+
+msgid "When a visitor uses the builder, the plugin sets an HTTP-only cookie named gmpro_user_token. The cookie lasts for one year, uses SameSite=Lax, is marked Secure on HTTPS sites, and is used only to recognize the visitor for access and generation limits. It is not used for advertising."
+msgstr "هنگامی که یک بازدیدکننده از گیف‌ساز استفاده می‌کند، افزونه یک کوکی فقط HTTP با نام gmpro_user_token تنظیم می‌کند. این کوکی یک سال اعتبار دارد، از SameSite=Lax استفاده می‌کند، در وب‌سایت‌های HTTPS با ویژگی Secure علامت‌گذاری می‌شود و فقط برای شناسایی بازدیدکننده جهت اعمال محدودیت‌های دسترسی و ساخت گیف استفاده می‌شود. این کوکی برای تبلیغات استفاده نمی‌شود."
+
+msgid "For abuse prevention and generation limits, the plugin creates pseudonymous fingerprints. For visitors, one fingerprint is derived from a random cookie token, and a separate rate-limit fingerprint is derived from the visitor's IP address and browser user-agent. The raw IP address and user-agent are used while creating the fingerprint but are not stored by the plugin. For signed-in users, the plugin may store their WordPress user ID."
+msgstr "برای جلوگیری از سوءاستفاده و اعمال محدودیت‌های ساخت گیف، افزونه اثرانگشت‌های مستعار ایجاد می‌کند. برای بازدیدکنندگان، یک اثرانگشت از یک توکن تصادفی کوکی و یک اثرانگشت جداگانه برای محدودسازی نرخ از نشانی IP و عامل کاربر مرورگر بازدیدکننده ساخته می‌شود. نشانی IP و عامل کاربر خام هنگام ایجاد اثرانگشت استفاده می‌شوند، اما توسط افزونه ذخیره نمی‌شوند. برای کاربران واردشده، افزونه ممکن است شناسه کاربری وردپرس آن‌ها را ذخیره کند."
+
+msgid "Generation records become eligible for deletion after approximately 30 days and are removed during scheduled cleanup. Expired rate-limit counters are also removed during scheduled cleanup. Generated GIF records may include the generated filename, file type, file size, storage path and URL, creation time, expiration time, and pseudonymous fingerprint."
+msgstr "سوابق ساخت پس از حدود ۳۰ روز واجد شرایط حذف می‌شوند و طی پاک‌سازی زمان‌بندی‌شده حذف خواهند شد. شمارنده‌های منقضی‌شده محدودیت نرخ نیز طی پاک‌سازی زمان‌بندی‌شده حذف می‌شوند. سوابق گیف‌های تولیدشده ممکن است شامل نام فایل تولیدشده، نوع فایل، اندازه فایل، مسیر ذخیره‌سازی و نشانی اینترنتی، زمان ایجاد، زمان انقضا و اثرانگشت مستعار باشند."
+
+msgid "Uploaded source images are removed after generation when possible. If a request is interrupted, temporary source files may remain until scheduled cleanup. Temporary generated GIFs become eligible for deletion after 24 hours and are removed during the next WordPress scheduled cleanup run. Cleanup timing depends on WP-Cron and may occur later on low-traffic sites or when WP-Cron is disabled."
+msgstr "تصاویر منبع بارگذاری‌شده در صورت امکان پس از ساخت حذف می‌شوند. اگر یک درخواست متوقف شود، فایل‌های منبع موقت ممکن است تا پاک‌سازی زمان‌بندی‌شده باقی بمانند. گیف‌های موقت تولیدشده پس از ۲۴ ساعت واجد شرایط حذف می‌شوند و در اجرای بعدی پاک‌سازی زمان‌بندی‌شده وردپرس حذف خواهند شد. زمان پاک‌سازی به WP-Cron وابسته است و ممکن است در سایت‌های کم‌ترافیک یا زمانی که WP-Cron غیرفعال است، دیرتر انجام شود."
+
+msgid "When permanent GIF storage is enabled, generated GIFs and their metadata remain until an administrator deletes them. Files are stored under the public WordPress uploads directory and may be accessible to anyone who knows the file URL. Users should not upload sensitive images unless the site owner has added appropriate access controls."
+msgstr "هنگامی که ذخیره‌سازی دائمی گیف فعال باشد، گیف‌های تولیدشده و فراداده‌های آن‌ها تا زمانی که مدیر آن‌ها را حذف کند باقی می‌مانند. فایل‌ها در پوشه عمومی بارگذاری‌های وردپرس ذخیره می‌شوند و ممکن است هر فردی که نشانی فایل را بداند به آن‌ها دسترسی داشته باشد. کاربران نباید تصاویر حساس بارگذاری کنند، مگر اینکه مالک سایت کنترل‌های دسترسی مناسب را اضافه کرده باشد."
+
+#, php-format
+msgid "If the site administrator enables Google reCAPTCHA v3, Google may receive data such as the visitor's IP address, browser information, and interaction data. Google's handling of that data is governed by the <a href=\"%1$s\">Google Privacy Policy</a> and <a href=\"%2$s\">Google Terms</a>."
+msgstr "اگر مدیر سایت Google reCAPTCHA v3 را فعال کند، ممکن است گوگل داده‌هایی مانند نشانی IP بازدیدکننده، اطلاعات مرورگر و داده‌های تعامل را دریافت کند. نحوه پردازش این داده‌ها توسط گوگل تابع <a href=\"%1$s\">سیاست حفظ حریم خصوصی گوگل</a> و <a href=\"%2$s\">شرایط استفاده گوگل</a> است."
+
+msgid "When Gif Maker Pro is uninstalled, its settings, database tables, generation records, rate-limit records, and files under its uploads directory are deleted."
+msgstr "هنگام حذف نصب گیف میکر پرو، تنظیمات، جدول‌های پایگاه داده، سوابق ساخت، سوابق محدودیت نرخ و فایل‌های موجود در پوشه بارگذاری‌های آن حذف می‌شوند."

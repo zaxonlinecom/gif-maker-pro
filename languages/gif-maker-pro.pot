@@ -1,0 +1,414 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Gif Maker Pro 1.0.0\n"
+"POT-Creation-Date: 2026-07-11 00:00+0330\n"
+"PO-Revision-Date: 2026-07-11 00:00+0330\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: gif-maker-pro\n"
+"X-Generator: Poedit 3.5\n"
+
+msgid "Gif Maker Pro"
+msgstr ""
+
+msgid "Create animated GIFs from uploaded images with per-frame timing."
+msgstr ""
+
+msgid "Create GIFs"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Stats"
+msgstr ""
+
+msgid "Shortcode"
+msgstr ""
+
+msgid "GIF Builder"
+msgstr ""
+
+msgid "Upload Images"
+msgstr ""
+
+msgid "Frames"
+msgstr ""
+
+msgid "Interval (ms)"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Remove frame"
+msgstr ""
+
+msgid "Generate GIF"
+msgstr ""
+
+msgid "Download GIF"
+msgstr ""
+
+msgid "Clear layers"
+msgstr ""
+
+msgid "Processing..."
+msgstr ""
+
+msgid "Maximum number of images"
+msgstr ""
+
+msgid "Allowed formats"
+msgstr ""
+
+msgid "Maximum file size per image (MB)"
+msgstr ""
+
+msgid "Image processing limits"
+msgstr ""
+
+msgid "Largest image width (pixels)"
+msgstr ""
+
+msgid "Largest image height (pixels)"
+msgstr ""
+
+msgid "Combined image limit (megapixels)"
+msgstr ""
+
+msgid "Longest frame delay (seconds)"
+msgstr ""
+
+msgid "These limits keep GIF creation responsive and prevent very large images from using too many server resources."
+msgstr ""
+
+msgid "Temporary upload filenames"
+msgstr ""
+
+msgid "Randomize filenames"
+msgstr ""
+
+msgid "Keep original filenames"
+msgstr ""
+
+msgid "Randomized filenames are safer for public builders. Original filenames are sanitized and WordPress may still append a suffix to avoid duplicates."
+msgstr ""
+
+msgid "Daily GIF limit for logged-in users"
+msgstr ""
+
+msgid "Maximum number of GIFs a logged-in user can create per day."
+msgstr ""
+
+msgid "Daily GIF limit for visitors"
+msgstr ""
+
+msgid "Maximum number of GIFs a visitor can create per day."
+msgstr ""
+
+msgid "Who can use the builder"
+msgstr ""
+
+msgid "Logged-in users and visitors"
+msgstr ""
+
+msgid "Logged-in users only"
+msgstr ""
+
+msgid "Visitors only"
+msgstr ""
+
+msgid "Upload behavior"
+msgstr ""
+
+msgid "Upload files when Generate GIF is clicked"
+msgstr ""
+
+msgid "Upload files immediately after selection"
+msgstr ""
+
+msgid "Frame layout"
+msgstr ""
+
+msgid "Grid"
+msgstr ""
+
+msgid "Carousel"
+msgstr ""
+
+msgid "Choose how uploaded images are displayed in the builder."
+msgstr ""
+
+msgid "Images per row"
+msgstr ""
+
+msgid "Choose how many frame cards should be visible in each row."
+msgstr ""
+
+msgid "Google reCAPTCHA v3 Site Key"
+msgstr ""
+
+msgid "Google reCAPTCHA v3 Secret Key"
+msgstr ""
+
+msgid "A secret key is already saved"
+msgstr ""
+
+msgid "Leave this field empty to keep the saved key, or enter a new key to replace it."
+msgstr ""
+
+msgid "Enter both the site key and secret key to enable reCAPTCHA, or leave both empty to disable it."
+msgstr ""
+
+msgid "Google reCAPTCHA requires both the site key and secret key. No settings were saved."
+msgstr ""
+
+msgid "Remove the saved reCAPTCHA keys"
+msgstr ""
+
+msgid "Store generated GIFs permanently"
+msgstr ""
+
+msgid "If enabled, generated GIFs are saved in the stored folder, shown in Stats, and remain there until an administrator deletes them. If disabled, generated GIFs are saved in the temp folder, shown in Stats, and removed automatically within 24 hours."
+msgstr ""
+
+msgid "Gif Maker style variant"
+msgstr ""
+
+msgid "Light"
+msgstr ""
+
+msgid "Dark"
+msgstr ""
+
+msgid "Light mode colors"
+msgstr ""
+
+msgid "Dark mode colors"
+msgstr ""
+
+msgid "Background color"
+msgstr ""
+
+msgid "Text color"
+msgstr ""
+
+msgid "Button color"
+msgstr ""
+
+msgid "Save Settings"
+msgstr ""
+
+msgid "Settings saved."
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Size"
+msgstr ""
+
+msgid "Created"
+msgstr ""
+
+msgid "Expires"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "No GIFs found."
+msgstr ""
+
+msgid "Copy this shortcode:"
+msgstr ""
+
+msgid "One or more files have an invalid format."
+msgstr ""
+
+msgid "Too many files selected."
+msgstr ""
+
+msgid "Too many files selected. Maximum allowed: %d."
+msgstr ""
+
+msgid "One or more files exceed the maximum file size."
+msgstr ""
+
+msgid "One or more images exceed the allowed dimensions."
+msgstr ""
+
+msgid "The selected images are too large to process together."
+msgstr ""
+
+msgid "One or more frame intervals are outside the allowed range."
+msgstr ""
+
+msgid "Daily GIF creation limit reached."
+msgstr ""
+
+msgid "Too many upload attempts. Please wait and try again."
+msgstr ""
+
+msgid "Too many GIF generation attempts. Please wait and try again."
+msgstr ""
+
+msgid "You are not allowed to use this builder."
+msgstr ""
+
+msgid "Captcha verification failed."
+msgstr ""
+
+msgid "GIF generation failed."
+msgstr ""
+
+msgid "GIF generation failed because the server ran out of memory or processing resources."
+msgstr ""
+
+msgid "The submitted files or frame timings are invalid."
+msgstr ""
+
+msgid "GIF generation is unavailable because neither GD nor Imagick is enabled on the server."
+msgstr ""
+
+msgid "GIF generation failed while writing the output file."
+msgstr ""
+
+msgid "Image upload failed. Please try again."
+msgstr ""
+
+msgid "This upload method is not currently allowed."
+msgstr ""
+
+msgid "One or more uploaded temporary files are invalid or no longer available."
+msgstr ""
+
+msgid "The selected GIF could not be found."
+msgstr ""
+
+msgid "The operation could not be saved to the database."
+msgstr ""
+
+msgid "The GIF file could not be deleted from the server."
+msgstr ""
+
+msgid "%1$d GIFs were deleted, but %2$d could not be deleted."
+msgstr ""
+
+msgid "Upload at least two images."
+msgstr ""
+
+msgid "Drag and drop frames to reorder them."
+msgstr ""
+
+msgid "Administrator only"
+msgstr ""
+
+msgid "The builder is currently unavailable for your access level."
+msgstr ""
+
+msgid "Generated GIFs"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Temporary"
+msgstr ""
+
+msgid "Stored"
+msgstr ""
+
+msgid "Never"
+msgstr ""
+
+msgid "Deleted."
+msgstr ""
+
+msgid "Delete this item?"
+msgstr ""
+
+msgid "Total created GIFs"
+msgstr ""
+
+msgid "Requirements"
+msgstr ""
+
+msgid "Requirement"
+msgstr ""
+
+msgid "Required"
+msgstr ""
+
+msgid "Current"
+msgstr ""
+
+msgid "Result"
+msgstr ""
+
+msgid "OK"
+msgstr ""
+
+msgid "Not OK"
+msgstr ""
+
+msgid "PHP version"
+msgstr ""
+
+msgid "Graphics engine"
+msgstr ""
+
+msgid "GD or Imagick"
+msgstr ""
+
+msgid "GD: %1$s — Imagick: %2$s"
+msgstr ""
+
+msgid "Memory limit"
+msgstr ""
+
+msgid "Upload max filesize"
+msgstr ""
+
+msgid "Post max size"
+msgstr ""
+
+msgid "Page"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "Select all"
+msgstr ""
+
+msgid "Delete selected"
+msgstr ""
+
+msgid "Choose images or drag them here"
+msgstr ""
+
+msgid "JPG, JPEG, PNG, WEBP"
+msgstr ""
+
+msgid "Uploading..."
+msgstr ""
+
+msgid "Generated GIF preview"
+msgstr ""
+
+msgid "Error"
+msgstr ""
